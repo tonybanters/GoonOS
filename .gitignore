@@ -1,0 +1,6 @@
+*.o
+.cache/
+package_manager/goon
+build/
+notes/
+compile_commands.json
